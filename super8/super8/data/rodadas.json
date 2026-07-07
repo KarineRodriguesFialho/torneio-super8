@@ -1,0 +1,68 @@
+{
+    "1": [
+        {
+            "jogo_id": 1,
+            "tipo": "fixo",
+            "A_j1": "Isabela Rodrigues",
+            "A_j2": "Maria Luiza",
+            "B_j1": "Fabiana Batista",
+            "B_j2": "Miguel Castro",
+            "gols_A": 3,
+            "gols_B": 8
+        },
+        {
+            "jogo_id": 2,
+            "tipo": "fixo",
+            "A_j1": "Vitor Fernandes",
+            "A_j2": "Kael Silva",
+            "B_j1": "Camila Pereira",
+            "B_j2": "Luiz Souza",
+            "gols_A": 9,
+            "gols_B": 2
+        }
+    ],
+    "2": [
+        {
+            "jogo_id": 1,
+            "tipo": "fixo",
+            "A_j1": "Isabela Rodrigues",
+            "A_j2": "Maria Luiza",
+            "B_j1": "Camila Pereira",
+            "B_j2": "Luiz Souza",
+            "gols_A": 7,
+            "gols_B": 9
+        },
+        {
+            "jogo_id": 2,
+            "tipo": "fixo",
+            "A_j1": "Fabiana Batista",
+            "A_j2": "Miguel Castro",
+            "B_j1": "Vitor Fernandes",
+            "B_j2": "Kael Silva",
+            "gols_A": 4,
+            "gols_B": 7
+        }
+    ],
+    "3": [
+        {
+            "jogo_id": 1,
+            "tipo": "fixo",
+            "A_j1": "Isabela Rodrigues",
+            "A_j2": "Maria Luiza",
+            "B_j1": "Vitor Fernandes",
+            "B_j2": "Kael Silva",
+            "gols_A": 8,
+            "gols_B": 9
+        },
+        {
+            "jogo_id": 2,
+            "tipo": "fixo",
+            "A_j1": "Camila Pereira",
+            "A_j2": "Luiz Souza",
+            "B_j1": "Fabiana Batista",
+            "B_j2": "Miguel Castro",
+            "gols_A": 4,
+            "gols_B": 7
+        }
+    ]
+}

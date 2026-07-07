@@ -1,0 +1,234 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 90px 0 70px 0; 
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: #ADD8E6;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+header h1 {
+    margin: 0; 
+    font-size: 2em;
+}
+
+footer {
+    background-color: #ADD8E6;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+footer p {
+    margin: 0;
+    font-size: 1.1em;
+}
+
+.container {
+    max-width: 650px;
+    width: 100%;
+    margin: auto; 
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+}
+
+h2 {
+    color: #1a365d;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+.btn-link {
+    display: block;
+    padding: 12px 20px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    font-size: 1.1em;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    transition: background 0.2s;
+}
+
+.btn-primary {
+    background-color: #3498db;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+}
+
+.btn-secondary {
+    background-color: #95a5a6;
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn-secondary:hover {
+    background-color: #7f8c8d;
+}
+
+button[type="submit"] {
+    background-color: #3498db;
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    font-weight: bold;
+    font-size: 1em;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: #2980b9;
+}
+
+
+.radio-container {
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 20px;
+    background-color: #f8fafc;
+    margin: 25px 0;
+    text-align: left;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    font-size: 1.05em;
+}
+
+.radio-option:last-child {
+    margin-bottom: 0;
+}
+
+.radio-option input[type="radio"] {
+    margin: 0;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+
+.botoes-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #edf2f7;
+}
+
+
+.alerta {
+    padding: 15px;
+    background-color: #e8f8f5;
+    border-left: 5px solid #2ecc71;
+    color: #27ae60;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    text-align: left;
+}
+
+
+.paginacao {
+    margin-bottom: 25px;
+    display: flex;
+    gap: 5px;
+}
+
+.paginacao a, .paginacao span {
+    padding: 10px 15px;
+    background: #ddd;
+    color: #333;
+    border-radius: 3px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.paginacao .ativo {
+    background: #3498db;
+    color: white;
+}
+
+.card-jogo {
+    border: 1px solid #e2e8f0;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    background: #fafafa;
+}
+
+.linha-jogo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.time-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.time-container input[type="number"] {
+    width: 60px;
+    padding: 8px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+table th {
+    background-color: #f1f5f9;
+}
